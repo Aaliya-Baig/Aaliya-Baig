@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Aaliya 👋
 
-<!--
-**Aaliya-Baig/Aaliya-Baig** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business analyst moving into data analytics. I have about 4 years of experience in business analysis, process improvement and operations (Citi, Regeneron, legal operations). I'm currently in the Applied Data Analytics & Visualization program at Sheridan College in Mississauga, ON.
 
-Here are some ideas to get you started:
+I like turning business questions into clear dashboards and data stories that help people make decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools I work with
+- **Visualization:** Power BI, Excel, Tableau (learning)
+- **Data & code:** SQL, Python (pandas), R
+- **Cloud:** AWS (S3, Athena)
+- **Business:** Requirements gathering, KPIs, process mapping, Agile/Scrum (Certified ScrumMaster)
+
+### 📊 Projects
+*New projects are added as I complete them. See my pinned repositories below.*
+
+### 🌱 Currently learning
+Tableau, Python and MongoDB
+
+### 📫 Let's connect
+[LinkedIn](https://www.linkedin.com/in/aaliya-baig/)
