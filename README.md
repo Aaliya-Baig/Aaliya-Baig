@@ -18,7 +18,7 @@ Certified ScrumMaster (CSM)
 |---|---|---|
 | [Rocky Mountain Bikes Sales Report](https://github.com/Aaliya-Baig/rocky-mountain-bikes-powerbi-dashboard) | 4-page report on 3 years of sales, built from 5 data sources | Power BI, Power Query, DAX |
 | [Corner Cup Coffee Chain Analysis](https://github.com/Aaliya-Baig/corner-cup-statistical-analysis) | What drives revenue across 12 coffee shops | Python, R, Excel |
-| [Daycare Handled](https://www.figma.com/design/0Gge5lHDb1XDYnMUULNSL8/Daycare-Handled-Prototype?node-id=0-1&t=xvNceF9zRkX2QsHW-1) | Daycare search and waitlist app, 9-screen prototype | Figma, SQL, Power BI |
+| [Daycare Handled](https://github.com/Aaliya-Baig/daycare-handled-prototype) | Daycare search, enrolment and waitlist app prototype | Figma, Agile/Scrum |
 
 *More projects coming soon: AWS clickstream analytics and an AI credit risk project plan.*
 
