@@ -20,8 +20,8 @@ Certified ScrumMaster (CSM)
 | [Corner Cup Coffee Chain Analysis](https://github.com/Aaliya-Baig/corner-cup-statistical-analysis) | What drives revenue across 12 coffee shops | Python, R, Excel |
 | [Daycare Handled](https://github.com/Aaliya-Baig/daycare-handled-prototype) | Daycare search, enrolment and waitlist app prototype | Figma, Agile/Scrum |
 | [Clickstream Analytics on AWS](https://github.com/Aaliya-Baig/aws-clickstream-analytics) | Serverless pipeline analyzing a year of website traffic | AWS S3, Glue, Athena, Redshift, SQL |
+| [AI Credit Risk Early Warning System](https://github.com/Aaliya-Baig/rbc-ai-credit-risk-project-plan) | 12-month, CAD $2M project plan for a bank | Project management, BSC, EVA, Excel |
 
-*More projects coming soon: AI credit risk project plan.*
 
 ### 🌱 Currently learning
 Python, MongoDB and advanced Tableau
