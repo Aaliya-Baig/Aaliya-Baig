@@ -11,7 +11,10 @@ I like turning business questions into clear dashboards and data stories that he
 - **Business:** Requirements gathering (BRDs, user stories), process mapping, KPIs, UAT, Agile/Scrum
 
 ### 🎓 Certifications
-Certified ScrumMaster (CSM)
+- AWS Academy Graduate: Cloud Foundations (2026)
+- Data Analyst Skillpath: Excel, SQL & Python (Udemy, 2025)
+- Power BI: Data Visualization (Udemy, 2025)
+- Certified ScrumMaster (CSM), 2019 to 2021 (expired)
 
 ### 📊 Projects
 | Project | What it shows | Tools |
