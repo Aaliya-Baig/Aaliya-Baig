@@ -1,6 +1,6 @@
 # Hi, I'm Aaliya 👋
 
-Data analyst with a business analysis background. I have about 5 years of experience across business process analysis, client experience, project coordination and legal operations at Citi, Regeneron, VoiceLogic and a Mississauga law firm. I'm currently completing the Applied Data Analytics & Visualization graduate certificate at Sheridan College in Mississauga, ON.
+Data analyst with a business analysis background. I have about 5 years of experience across business process analysis, client experience, project coordination and legal operations at Citi, VoiceLogic, a Mississauga law firm and Vinmar Digital Analytics (on a Regeneron engagement). I'm currently completing the Applied Data Analytics & Visualization graduate certificate at Sheridan College in Mississauga, ON.
 
 I like turning business questions into clear dashboards and data stories that help people make decisions.
 
