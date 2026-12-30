@@ -31,4 +31,4 @@ I like turning business questions into clear dashboards and data stories that he
 Python, MongoDB and advanced Tableau
 
 ### 📫 Let's connect
-[LinkedIn](https://www.linkedin.com/in/aaliya-baig/)
+[LinkedIn](https://www.linkedin.com/in/aaliya-baig/) · [Portfolio website](https://aaliya-baig.github.io)
